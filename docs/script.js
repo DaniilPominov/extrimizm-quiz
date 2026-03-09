@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // Загрузка фонового изображения
     function loadBackgroundImage() {
         const backgroundImages = [
-            'url("./images/background.jpg")'
+            'url("./images/background2.jpg")'
         ];
         const randomIndex = Math.floor(Math.random() * backgroundImages.length);
         document.body.style.backgroundImage = backgroundImages[randomIndex];
